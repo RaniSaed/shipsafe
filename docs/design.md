@@ -2,7 +2,6 @@
 
 ## What it is
 An uptime monitoring service, built and run like a real production system.
-It is a learning project: Rani types the code, Claude explains and reviews.
 
 ## App
 - API (Python, FastAPI): add, list and delete monitors; status and history
